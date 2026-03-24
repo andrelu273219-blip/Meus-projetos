@@ -1,0 +1,6 @@
+nome = input('Digite seu nome: ')
+email = input('Digite seu email: ')
+tel = input('Digite seu telefone: ')
+print('Nome do usuario: ',nome)
+print('Email do usuario: ',email)
+print('Telefone do usuario: ',tel)
